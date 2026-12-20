@@ -1,0 +1,10 @@
+C:\Разработка приложений\ladWork4_variant5\ladWork4_variant5\bin\Debug\ladWork4_variant5.exe.config
+C:\Разработка приложений\ladWork4_variant5\ladWork4_variant5\bin\Debug\ladWork4_variant5.exe
+C:\Разработка приложений\ladWork4_variant5\ladWork4_variant5\bin\Debug\ladWork4_variant5.pdb
+C:\Разработка приложений\ladWork4_variant5\ladWork4_variant5\obj\Debug\ladWork4_variant5.csprojAssemblyReference.cache
+C:\Разработка приложений\ladWork4_variant5\ladWork4_variant5\obj\Debug\ladWork4_variant5.Form1.resources
+C:\Разработка приложений\ladWork4_variant5\ladWork4_variant5\obj\Debug\ladWork4_variant5.Properties.Resources.resources
+C:\Разработка приложений\ladWork4_variant5\ladWork4_variant5\obj\Debug\ladWork4_variant5.csproj.GenerateResource.cache
+C:\Разработка приложений\ladWork4_variant5\ladWork4_variant5\obj\Debug\ladWork4_variant5.csproj.CoreCompileInputs.cache
+C:\Разработка приложений\ladWork4_variant5\ladWork4_variant5\obj\Debug\ladWork4_variant5.exe
+C:\Разработка приложений\ladWork4_variant5\ladWork4_variant5\obj\Debug\ladWork4_variant5.pdb
