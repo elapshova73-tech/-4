@@ -1,0 +1,10 @@
+C:\Разработка приложений\Lab4_Part4\Lab4_Part4\bin\Debug\Lab4_Part4.exe.config
+C:\Разработка приложений\Lab4_Part4\Lab4_Part4\bin\Debug\Lab4_Part4.exe
+C:\Разработка приложений\Lab4_Part4\Lab4_Part4\bin\Debug\Lab4_Part4.pdb
+C:\Разработка приложений\Lab4_Part4\Lab4_Part4\obj\Debug\Lab4_Part4.csprojAssemblyReference.cache
+C:\Разработка приложений\Lab4_Part4\Lab4_Part4\obj\Debug\Lab4_Part4.Form1.resources
+C:\Разработка приложений\Lab4_Part4\Lab4_Part4\obj\Debug\Lab4_Part4.Properties.Resources.resources
+C:\Разработка приложений\Lab4_Part4\Lab4_Part4\obj\Debug\Lab4_Part4.csproj.GenerateResource.cache
+C:\Разработка приложений\Lab4_Part4\Lab4_Part4\obj\Debug\Lab4_Part4.csproj.CoreCompileInputs.cache
+C:\Разработка приложений\Lab4_Part4\Lab4_Part4\obj\Debug\Lab4_Part4.exe
+C:\Разработка приложений\Lab4_Part4\Lab4_Part4\obj\Debug\Lab4_Part4.pdb
